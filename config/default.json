@@ -1,0 +1,58 @@
+{
+  "assessment": {
+    "profile": "balanced",
+    "industry": "saas-b2b",
+    "analysis_depth": "standard"
+  },
+  "estimation": {
+    "team_rates": {
+      "principal": 25000,
+      "senior": 18000,
+      "mid": 13000,
+      "junior": 9000
+    },
+    "overhead_multipliers": {
+      "infrastructure": 0.12,
+      "training": 0.075,
+      "opportunity_cost": 0.2
+    },
+    "roi_assumptions": {
+      "discount_rate": 0.10,
+      "analysis_years": 5,
+      "operational_savings_rate": 0.25,
+      "maintenance_reduction_rate": 0.15,
+      "revenue_enablement_rate": 0.4
+    }
+  },
+  "thresholds": {
+    "complexity": {
+      "low": 5,
+      "medium": 10,
+      "high": 15,
+      "critical": 20
+    },
+    "cvss": {
+      "low": 3.9,
+      "medium": 6.9,
+      "high": 8.9,
+      "critical": 10.0
+    },
+    "documentation_coverage": {
+      "excellent": 80,
+      "good": 60,
+      "fair": 40,
+      "poor": 0
+    }
+  },
+  "exclude_patterns": [
+    "**/node_modules/**",
+    "**/.git/**",
+    "**/dist/**",
+    "**/build/**",
+    "**/vendor/**",
+    "**/.next/**",
+    "**/__pycache__/**",
+    "**/target/**",
+    "**/.gradle/**"
+  ]
+}

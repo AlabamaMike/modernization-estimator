@@ -1,0 +1,47 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+
+# Testing
+coverage/
+.nyc_output/
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+dist/
+build/
+*.tgz
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Assessment outputs
+reports/
+assessments/
+*.report.json
+*.report.pdf
+*.report.pptx
+*.report.xlsx
+
+# Data
+data/cache/
+data/temp/
+
+# Runtime
+*.pid
+*.seed
+*.pid.lock
